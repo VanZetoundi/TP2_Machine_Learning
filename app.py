@@ -39,10 +39,11 @@ warnings.filterwarnings("ignore")
 # ─────────────────────────────────────────────────────────────────────────────
 # Chemins
 # ─────────────────────────────────────────────────────────────────────────────
-BASE   = os.path.dirname(os.path.abspath(__file__))
-DATA   = os.path.join(BASE, "..", "data")
-MODELS = os.path.join(BASE, "..", "models")
-ASSETS = os.path.join(BASE, "assets")
+BASE = os.path.dirname(os.path.abspath(__file__))
+
+DATA = os.environ.get("DATA_PATH", os.path.join(BASE, "data"))
+MODELS = os.environ.get("MODELS_PATH", os.path.join(BASE, "models"))
+ASSETS = os.environ.get("ASSETS_PATH", os.path.join(BASE, "assets"))
 
 # ─────────────────────────────────────────────────────────────────────────────
 # Palette
