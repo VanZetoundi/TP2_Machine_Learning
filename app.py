@@ -1,6 +1,6 @@
 """
 app.py  —  Tableau de bord ML  —  TP2
-Licence MTQ 3A (S6)  |  Prof. S.C.K. TEKOUABOU
+ETOUNDI TSANGA ELIHU FREDERIC
 
 3 pages :  Census Income  |  Auto MPG  |  Dry Bean
   - Visualisations interactives des donnees brutes
@@ -1821,10 +1821,10 @@ def predict_bean(n, area, perim, major, minor, convex, eqdiam,
 
 # ─────────────────────────────────────────────────────────────────────────────
 if __name__ == "__main__":
-    print()
-    print("=" * 54)
-    print("  ML Dashboard  —  TP2  |  Licence MTQ 3A")
-    print("  Acces :  http://localhost:8050")
-    print("=" * 54)
-    print()
-    app.run(debug=True, host="0.0.0.0", port=8050)
+    port = int(os.environ.get("PORT", 8050))
+
+    app.run(
+        host="0.0.0.0",
+        port=port,
+        debug=True
+    )
